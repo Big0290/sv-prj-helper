@@ -104,6 +104,6 @@
     "marked": "^16.4.1",
     "prismjs": "^1.30.0",
     "qrcode": "^1.5.4",
-    "svelte-dnd-action": "^0.9.66"
+    "svelte-dnd-action": "^0.9.67"
   }
 }
